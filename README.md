@@ -1,5 +1,5 @@
 ### Hi, I'm Arash Rafiee 👋
-I'm a coastal engineer and Ph.D. candidate in Ocean Engineering at the University of Rhode Island. I model storm surge, waves and flooding, from hurricanes offshore to rivers inland. I run coupled [ADCIRC](https://adcirc.org)–SWAN forecasts for Southern New England on HPC systems, and I write Python tools that turn model output into flood maps. I'm interested in compound flooding, nearshore waves and erosion, and hurricane loads on offshore wind turbines.
+I'm a coastal engineer and Ph.D. candidate in Ocean Engineering at the University of Rhode Island. I model storm surge, waves and flooding, from hurricanes offshore to rivers inland. I run coupled ADCIRC–SWAN forecasts for Southern New England on HPC systems, and I write Python tools that turn model output into flood maps. I'm interested in compound flooding, nearshore waves and erosion, and hurricane loads on offshore wind turbines.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Arash%20Rafiee-0A66C2?style=flat)](https://www.linkedin.com/in/arash-rafiee-830347227/)
 [![ORCID](https://img.shields.io/badge/ORCID-Arash%20Rafiee-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-8595-6497)
